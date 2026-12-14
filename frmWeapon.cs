@@ -34,5 +34,32 @@ namespace COMP1115FinalTriumbariCosimo
         {
 
         }
+        public class Weapon
+        {
+            // Properties from the weapon class
+            public string Name { get; set; }
+            public string Type { get; set; }
+            public int Damage { get; set; }
+
+            // Constructor that allows to handle the 3 parameters
+            public Weapon(string name, string type, int damage)
+            {
+                Name = name;
+                Type = type;
+                Damage = damage;
+            }
+
+            // Save method
+            public void Save()
+            {
+                string weaponInfo = Name + "," + Type + "," + Damage;
+
+                File.AppendAllText("weapons.txt", weaponInfo + Environment.NewLine);
+                //Expanding on the save method for 
+
+            }
+
+
+        }
     }
 }
