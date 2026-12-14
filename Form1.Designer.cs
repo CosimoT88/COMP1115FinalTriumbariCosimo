@@ -55,7 +55,7 @@
             // 
             // txtEnter
             // 
-            txtEnter.Location = new Point(478, 233);
+            txtEnter.Location = new Point(477, 221);
             txtEnter.Name = "txtEnter";
             txtEnter.Size = new Size(125, 27);
             txtEnter.TabIndex = 2;
