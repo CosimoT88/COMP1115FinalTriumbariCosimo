@@ -59,6 +59,7 @@
             txtEnter.Name = "txtEnter";
             txtEnter.Size = new Size(125, 27);
             txtEnter.TabIndex = 2;
+            txtEnter.TextChanged += txtEnter_TextChanged;
             // 
             // btnEnter
             // 
@@ -68,6 +69,7 @@
             btnEnter.TabIndex = 3;
             btnEnter.Text = "Enter";
             btnEnter.UseVisualStyleBackColor = true;
+            btnEnter.Click += btnEnter_Click;
             // 
             // Form1
             // 
