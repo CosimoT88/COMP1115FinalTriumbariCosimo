@@ -32,7 +32,6 @@
             lblAccessCode = new Label();
             txtEnter = new TextBox();
             btnEnter = new Button();
-            btnSave = new Button();
             SuspendLayout();
             // 
             // lblEnterAcessCode
@@ -72,22 +71,11 @@
             btnEnter.UseVisualStyleBackColor = true;
             btnEnter.Click += btnEnter_Click;
             // 
-            // btnSave
-            // 
-            btnSave.Location = new Point(467, 306);
-            btnSave.Name = "btnSave";
-            btnSave.Size = new Size(165, 88);
-            btnSave.TabIndex = 4;
-            btnSave.Text = "Save";
-            btnSave.UseVisualStyleBackColor = true;
-            btnSave.Click += btnSave_Click;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(btnSave);
             Controls.Add(btnEnter);
             Controls.Add(txtEnter);
             Controls.Add(lblAccessCode);
@@ -104,6 +92,5 @@
         private Label lblAccessCode;
         private TextBox txtEnter;
         private Button btnEnter;
-        private Button btnSave;
     }
 }

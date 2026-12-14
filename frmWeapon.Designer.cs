@@ -35,6 +35,7 @@
             txtType = new TextBox();
             txtDamage = new TextBox();
             label3 = new Label();
+            btnSave = new Button();
             SuspendLayout();
             // 
             // label1
@@ -101,11 +102,22 @@
             label3.TabIndex = 6;
             label3.Text = "Save your weapons";
             // 
+            // btnSave
+            // 
+            btnSave.Location = new Point(611, 323);
+            btnSave.Name = "btnSave";
+            btnSave.Size = new Size(165, 88);
+            btnSave.TabIndex = 7;
+            btnSave.Text = "Save";
+            btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
+            // 
             // frmWeapon
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnSave);
             Controls.Add(label3);
             Controls.Add(txtDamage);
             Controls.Add(txtType);
@@ -129,5 +141,6 @@
         private TextBox txtType;
         private TextBox txtDamage;
         private Label label3;
+        private Button btnSave;
     }
 }

@@ -61,5 +61,44 @@ namespace COMP1115FinalTriumbariCosimo
 
 
         }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            // Step 1: Validate the 3 inputs
+            if (txtName.Text == "" || txtType.Text == "" || txtDamage.Text == "")
+            {
+                MessageBox.Show("Please fill in all fields.");
+                return;
+            }
+
+            try
+            {
+
+                //Note I am going to commit this but I could not get  it to work 
+                // Step 2: Create a new Weapon object
+                Weapon weapons = new Weapon();
+
+                // Step 3: Populate the 3 properties
+                weapons.Name = txtName.Text;
+                weapons.Type = txtType.Text;
+                weapons.Damage = Convert.ToInt32(txtDamage.Text);
+
+                // Step 4: Call the Save method
+                weapons.Save();
+
+                // Step 5: Show confirmation
+                MessageBox.Show("Weapon saved successfully!");
+
+                // Step 6: Clear the inputs
+                txtName.Clear();
+                txtType.Clear();
+                txtDamage.Clear();
+            }
+            catch (Exception ex)
+            {
+                // Handle errors
+                MessageBox.Show("Error saving weapon: " + ex.Message);
+            }
+        }
     }
 }

@@ -39,7 +39,7 @@
             listView1.Columns.AddRange(new ColumnHeader[] { ColumnName, ColumnType, ColumnDamage });
             listView1.Location = new Point(235, 12);
             listView1.Name = "listView1";
-            listView1.Size = new Size(308, 311);
+            listView1.Size = new Size(302, 332);
             listView1.TabIndex = 0;
             listView1.UseCompatibleStateImageBehavior = false;
             listView1.View = View.Details;
